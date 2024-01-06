@@ -6,5 +6,8 @@ The player must be able to:
 - create a skill with a name and description
 - select the roll to make (dice type and bonus)
 - select the basic success number (optional)
-- select the channel to send the emote
+- select the channel to send the skillSheet notification
 - click to generate a roll with emote like "<charName> rolls <diceRolled> for <skillName> <optional:scoreToBeat> and gets <diceRollResult>.
+
+Notes:
+- the skillsheet notification sent need to be constructed by the add-on himself and transmitted to all the skillSheet clients for avoid cheating.
